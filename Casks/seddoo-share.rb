@@ -1,6 +1,6 @@
 cask "seddoo-share" do
-  version "1.1.18"
-  sha256 "8d1e39b7550ee1a86ca49dbd69198f4fcbb51ac0add51a11d81adc3390e90789"
+  version "1.1.19"
+  sha256 "222fb48a216c0fba97ff54c1136865043817c25b08ffa591607f269c77cb5cba"
 
   url "https://share.seddoo.net/updates/Seddoo-Share_#{version}_aarch64.dmg"
   name "Seddoo Share"
